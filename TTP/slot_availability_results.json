@@ -4,10 +4,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-22T11:00",
+        "endTimestamp": "2026-12-16T13:50",
         "locationId": 5001,
         "remoteInd": false,
-        "startTimestamp": "2026-12-22T10:50"
+        "startTimestamp": "2026-12-16T13:40"
       }
     ],
     "lastPublishedDate": "2027-06-01T14:20:00"
@@ -17,10 +17,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-07T07:00",
+        "endTimestamp": "2026-12-07T07:30",
         "locationId": 5002,
         "remoteInd": false,
-        "startTimestamp": "2026-12-07T06:50"
+        "startTimestamp": "2026-12-07T07:20"
       }
     ],
     "lastPublishedDate": "2026-12-24T16:50:00"
@@ -30,10 +30,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T08:50",
+        "endTimestamp": "2026-12-15T08:30",
         "locationId": 5003,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T08:40"
+        "startTimestamp": "2026-12-15T08:20"
       }
     ],
     "lastPublishedDate": "2027-02-26T13:35:00"
@@ -43,10 +43,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-06T10:00",
+        "endTimestamp": "2026-12-06T10:20",
         "locationId": 5004,
         "remoteInd": false,
-        "startTimestamp": "2026-12-06T09:50"
+        "startTimestamp": "2026-12-06T10:10"
       }
     ],
     "lastPublishedDate": "2027-03-31T16:50:00"
@@ -56,10 +56,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-28T06:30",
+        "endTimestamp": "2026-12-29T06:50",
         "locationId": 5005,
         "remoteInd": false,
-        "startTimestamp": "2026-12-28T06:20"
+        "startTimestamp": "2026-12-29T06:40"
       }
     ],
     "lastPublishedDate": "2026-12-31T13:00:00"
@@ -69,10 +69,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-08T06:50",
+        "endTimestamp": "2026-12-09T06:30",
         "locationId": 5006,
         "remoteInd": false,
-        "startTimestamp": "2026-12-08T06:40"
+        "startTimestamp": "2026-12-09T06:20"
       }
     ],
     "lastPublishedDate": "2026-12-30T12:50:00"
@@ -95,10 +95,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-07T08:50",
+        "endTimestamp": "2026-12-07T09:00",
         "locationId": 5021,
         "remoteInd": false,
-        "startTimestamp": "2026-12-07T08:40"
+        "startTimestamp": "2026-12-07T08:50"
       }
     ],
     "lastPublishedDate": "2027-03-31T14:50:00"
@@ -160,10 +160,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T08:40",
+        "endTimestamp": "2026-12-11T08:40",
         "locationId": 5101,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T08:30"
+        "startTimestamp": "2026-12-11T08:30"
       }
     ],
     "lastPublishedDate": "2027-02-27T15:50:00"
@@ -186,10 +186,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T07:20",
+        "endTimestamp": "2026-12-06T07:30",
         "locationId": 5140,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T07:10"
+        "startTimestamp": "2026-12-06T07:20"
       }
     ],
     "lastPublishedDate": "2027-01-31T18:50:00"
@@ -199,10 +199,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-07T07:30",
+        "endTimestamp": "2026-12-07T07:50",
         "locationId": 5141,
         "remoteInd": false,
-        "startTimestamp": "2026-12-07T07:20"
+        "startTimestamp": "2026-12-07T07:40"
       }
     ],
     "lastPublishedDate": "2026-12-25T14:40:00"
@@ -212,10 +212,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T07:10",
+        "endTimestamp": "2026-12-06T07:10",
         "locationId": 5142,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T07:00"
+        "startTimestamp": "2026-12-06T07:00"
       }
     ],
     "lastPublishedDate": "2027-01-31T21:50:00"
@@ -225,10 +225,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T14:30",
+        "endTimestamp": "2026-12-07T09:00",
         "locationId": 5161,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T14:20"
+        "startTimestamp": "2026-12-07T08:50"
       }
     ],
     "lastPublishedDate": "2027-03-29T15:20:00"
@@ -238,10 +238,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T11:00",
+        "endTimestamp": "2026-12-06T10:20",
         "locationId": 5180,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T10:50"
+        "startTimestamp": "2026-12-06T10:10"
       }
     ],
     "lastPublishedDate": "2026-12-11T21:30:00"
@@ -251,10 +251,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T08:20",
+        "endTimestamp": "2026-12-07T08:20",
         "locationId": 5181,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T08:10"
+        "startTimestamp": "2026-12-07T08:10"
       }
     ],
     "lastPublishedDate": "2027-01-15T17:50:00"
@@ -264,10 +264,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T07:30",
+        "endTimestamp": "2026-12-06T10:10",
         "locationId": 5182,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T07:20"
+        "startTimestamp": "2026-12-06T10:00"
       }
     ],
     "lastPublishedDate": "2026-12-31T15:00:00"
@@ -277,10 +277,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-07T09:40",
+        "endTimestamp": "2026-12-07T08:20",
         "locationId": 5183,
         "remoteInd": false,
-        "startTimestamp": "2026-12-07T09:30"
+        "startTimestamp": "2026-12-07T08:10"
       }
     ],
     "lastPublishedDate": "2026-12-23T15:30:00"
@@ -303,10 +303,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-07T07:30",
+        "endTimestamp": "2026-12-07T07:40",
         "locationId": 5300,
         "remoteInd": false,
-        "startTimestamp": "2026-12-07T07:20"
+        "startTimestamp": "2026-12-07T07:30"
       }
     ],
     "lastPublishedDate": "2026-12-30T18:10:00"
@@ -329,10 +329,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-08T14:50",
+        "endTimestamp": "2026-12-06T06:20",
         "locationId": 5340,
         "remoteInd": false,
-        "startTimestamp": "2026-12-08T14:40"
+        "startTimestamp": "2026-12-06T06:10"
       }
     ],
     "lastPublishedDate": "2027-02-28T14:50:00"
@@ -342,10 +342,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T10:30",
+        "endTimestamp": "2026-12-12T14:30",
         "locationId": 5360,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T10:20"
+        "startTimestamp": "2026-12-12T14:20"
       }
     ],
     "lastPublishedDate": "2027-01-29T14:50:00"
@@ -355,10 +355,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-01-06T13:30",
+        "endTimestamp": "2027-01-07T09:30",
         "locationId": 5380,
         "remoteInd": false,
-        "startTimestamp": "2027-01-06T13:20"
+        "startTimestamp": "2027-01-07T09:20"
       }
     ],
     "lastPublishedDate": "2027-02-28T14:50:00"
@@ -381,10 +381,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-07T11:40",
+        "endTimestamp": "2026-12-14T09:20",
         "locationId": 5420,
         "remoteInd": false,
-        "startTimestamp": "2026-12-07T11:30"
+        "startTimestamp": "2026-12-14T09:10"
       }
     ],
     "lastPublishedDate": "2027-01-29T15:20:00"
@@ -394,10 +394,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-12T08:20",
+        "endTimestamp": "2026-12-12T08:30",
         "locationId": 5441,
         "remoteInd": false,
-        "startTimestamp": "2026-12-12T08:10"
+        "startTimestamp": "2026-12-12T08:20"
       }
     ],
     "lastPublishedDate": "2027-01-31T15:40:00"
@@ -407,10 +407,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-07T13:00",
+        "endTimestamp": "2026-12-07T09:50",
         "locationId": 5443,
         "remoteInd": false,
-        "startTimestamp": "2026-12-07T12:50"
+        "startTimestamp": "2026-12-07T09:40"
       }
     ],
     "lastPublishedDate": "2027-04-02T15:20:00"
@@ -420,10 +420,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T06:30",
+        "endTimestamp": "2026-12-06T06:30",
         "locationId": 5444,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T06:20"
+        "startTimestamp": "2026-12-06T06:20"
       }
     ],
     "lastPublishedDate": "2027-01-09T21:50:00"
@@ -433,10 +433,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T20:50",
+        "endTimestamp": "2026-12-06T19:40",
         "locationId": 5445,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T20:40"
+        "startTimestamp": "2026-12-06T19:30"
       }
     ],
     "lastPublishedDate": "2026-12-27T20:40:00"
@@ -446,10 +446,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-17T08:20",
+        "endTimestamp": "2026-12-09T09:40",
         "locationId": 5446,
         "remoteInd": false,
-        "startTimestamp": "2026-12-17T08:10"
+        "startTimestamp": "2026-12-09T09:30"
       }
     ],
     "lastPublishedDate": "2027-01-29T21:20:00"
@@ -463,10 +463,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-10T10:50",
+        "endTimestamp": "2026-12-10T09:30",
         "locationId": 5460,
         "remoteInd": false,
-        "startTimestamp": "2026-12-10T10:40"
+        "startTimestamp": "2026-12-10T09:20"
       }
     ],
     "lastPublishedDate": "2027-04-30T14:50:00"
@@ -502,10 +502,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-08T12:20",
+        "endTimestamp": "2026-12-09T10:00",
         "locationId": 6480,
         "remoteInd": false,
-        "startTimestamp": "2026-12-08T12:10"
+        "startTimestamp": "2026-12-09T09:50"
       }
     ],
     "lastPublishedDate": "2027-01-29T14:50:00"
@@ -515,10 +515,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-16T07:00",
+        "endTimestamp": "2026-12-16T07:20",
         "locationId": 6840,
         "remoteInd": false,
-        "startTimestamp": "2026-12-16T06:50"
+        "startTimestamp": "2026-12-16T07:10"
       }
     ],
     "lastPublishedDate": "2027-02-25T15:20:00"
@@ -532,10 +532,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-01-04T15:10",
+        "endTimestamp": "2027-01-04T16:30",
         "locationId": 6940,
         "remoteInd": false,
-        "startTimestamp": "2027-01-04T15:00"
+        "startTimestamp": "2027-01-04T16:20"
       }
     ],
     "lastPublishedDate": "2027-01-29T16:50:00"
@@ -545,27 +545,36 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-01-13T08:40",
+        "endTimestamp": "2027-01-13T09:00",
         "locationId": 7160,
         "remoteInd": false,
-        "startTimestamp": "2027-01-13T08:30"
+        "startTimestamp": "2027-01-13T08:50"
       }
     ],
     "lastPublishedDate": "2027-02-05T15:10:00"
   },
   "7520": {
-    "availableSlots": [],
-    "lastPublishedDate": "2026-12-14T18:50:00"
+    "availableSlots": [
+      {
+        "active": true,
+        "duration": 10,
+        "endTimestamp": "2026-12-18T09:30",
+        "locationId": 7520,
+        "remoteInd": false,
+        "startTimestamp": "2026-12-18T09:20"
+      }
+    ],
+    "lastPublishedDate": "2026-12-21T12:50:00"
   },
   "7540": {
     "availableSlots": [
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-07T09:10",
+        "endTimestamp": "2026-12-07T09:30",
         "locationId": 7540,
         "remoteInd": false,
-        "startTimestamp": "2026-12-07T09:00"
+        "startTimestamp": "2026-12-07T09:20"
       }
     ],
     "lastPublishedDate": "2027-01-29T11:50:00"
@@ -575,10 +584,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-04-25T15:50",
+        "endTimestamp": "2027-04-22T15:50",
         "locationId": 7600,
         "remoteInd": false,
-        "startTimestamp": "2027-04-25T15:40"
+        "startTimestamp": "2027-04-22T15:40"
       }
     ],
     "lastPublishedDate": "2027-06-17T17:20:00"
@@ -588,10 +597,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T12:50",
+        "endTimestamp": "2026-12-08T13:20",
         "locationId": 7680,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T12:40"
+        "startTimestamp": "2026-12-08T13:10"
       }
     ],
     "lastPublishedDate": "2027-05-27T14:50:00"
@@ -601,23 +610,23 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-08T09:30",
+        "endTimestamp": "2026-12-08T09:50",
         "locationId": 7740,
         "remoteInd": false,
-        "startTimestamp": "2026-12-08T09:20"
+        "startTimestamp": "2026-12-08T09:40"
       }
     ],
-    "lastPublishedDate": "2026-12-11T07:20:00"
+    "lastPublishedDate": "2026-12-11T13:20:00"
   },
   "7820": {
     "availableSlots": [
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-01-07T08:20",
+        "endTimestamp": "2026-12-06T08:20",
         "locationId": 7820,
         "remoteInd": false,
-        "startTimestamp": "2027-01-07T08:10"
+        "startTimestamp": "2026-12-06T08:10"
       }
     ],
     "lastPublishedDate": "2027-01-29T11:20:00"
@@ -644,10 +653,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-07T07:20",
+        "endTimestamp": "2026-12-07T08:20",
         "locationId": 8020,
         "remoteInd": false,
-        "startTimestamp": "2026-12-07T07:10"
+        "startTimestamp": "2026-12-07T08:10"
       }
     ],
     "lastPublishedDate": "2026-12-11T14:50:00"
@@ -670,10 +679,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T09:20",
+        "endTimestamp": "2026-12-09T09:20",
         "locationId": 8100,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T09:10"
+        "startTimestamp": "2026-12-09T09:10"
       }
     ],
     "lastPublishedDate": "2027-02-06T16:00:00"
@@ -696,10 +705,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-21T12:30",
+        "endTimestamp": "2026-12-07T14:20",
         "locationId": 9040,
         "remoteInd": false,
-        "startTimestamp": "2026-12-21T12:20"
+        "startTimestamp": "2026-12-07T14:10"
       }
     ],
     "lastPublishedDate": "2026-12-28T14:20:00"
@@ -709,10 +718,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T08:40",
+        "endTimestamp": "2026-12-06T08:40",
         "locationId": 9101,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T08:30"
+        "startTimestamp": "2026-12-06T08:30"
       }
     ],
     "lastPublishedDate": "2027-01-31T17:20:00"
@@ -722,10 +731,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-06T11:20",
+        "endTimestamp": "2026-12-07T11:10",
         "locationId": 9140,
         "remoteInd": false,
-        "startTimestamp": "2026-12-06T11:10"
+        "startTimestamp": "2026-12-07T11:00"
       }
     ],
     "lastPublishedDate": "2026-12-29T14:20:00"
@@ -735,10 +744,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-01-19T11:20",
+        "endTimestamp": "2026-12-29T15:00",
         "locationId": 9180,
         "remoteInd": false,
-        "startTimestamp": "2027-01-19T11:10"
+        "startTimestamp": "2026-12-29T14:50"
       }
     ],
     "lastPublishedDate": "2027-03-31T14:50:00"
@@ -748,10 +757,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T11:05",
+        "endTimestamp": "2026-12-06T09:45",
         "locationId": 9200,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T10:55"
+        "startTimestamp": "2026-12-06T09:35"
       }
     ],
     "lastPublishedDate": "2027-01-31T16:45:00"
@@ -761,10 +770,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T11:40",
+        "endTimestamp": "2026-12-09T14:50",
         "locationId": 9240,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T11:30"
+        "startTimestamp": "2026-12-09T14:40"
       }
     ],
     "lastPublishedDate": "2026-12-30T15:20:00"
@@ -774,10 +783,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T13:10",
+        "endTimestamp": "2026-12-06T13:50",
         "locationId": 9260,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T13:00"
+        "startTimestamp": "2026-12-06T13:40"
       }
     ],
     "lastPublishedDate": "2027-02-28T14:50:00"
@@ -787,10 +796,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-06T09:50",
+        "endTimestamp": "2026-12-06T11:20",
         "locationId": 9740,
         "remoteInd": false,
-        "startTimestamp": "2026-12-06T09:40"
+        "startTimestamp": "2026-12-06T11:10"
       }
     ],
     "lastPublishedDate": "2027-01-29T15:30:00"
@@ -800,10 +809,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-07T12:30",
+        "endTimestamp": "2026-12-07T12:50",
         "locationId": 10260,
         "remoteInd": false,
-        "startTimestamp": "2026-12-07T12:20"
+        "startTimestamp": "2026-12-07T12:40"
       }
     ],
     "lastPublishedDate": "2027-02-26T14:50:00"
@@ -817,16 +826,25 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-01-11T11:20",
+        "endTimestamp": "2027-01-11T12:20",
         "locationId": 11002,
         "remoteInd": false,
-        "startTimestamp": "2027-01-11T11:10"
+        "startTimestamp": "2027-01-11T12:10"
       }
     ],
     "lastPublishedDate": "2027-01-27T13:50:00"
   },
   "11841": {
-    "availableSlots": [],
+    "availableSlots": [
+      {
+        "active": true,
+        "duration": 10,
+        "endTimestamp": "2026-12-06T10:20",
+        "locationId": 11841,
+        "remoteInd": false,
+        "startTimestamp": "2026-12-06T10:10"
+      }
+    ],
     "lastPublishedDate": "2026-12-30T12:20:00"
   },
   "11981": {
@@ -834,10 +852,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-07T08:30",
+        "endTimestamp": "2026-12-07T09:30",
         "locationId": 11981,
         "remoteInd": false,
-        "startTimestamp": "2026-12-07T08:20"
+        "startTimestamp": "2026-12-07T09:20"
       }
     ],
     "lastPublishedDate": "2026-12-23T15:30:00"
@@ -864,10 +882,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T10:20",
+        "endTimestamp": "2026-12-06T08:30",
         "locationId": 12781,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T10:10"
+        "startTimestamp": "2026-12-06T08:20"
       }
     ],
     "lastPublishedDate": "2027-03-30T15:50:00"
@@ -877,10 +895,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T08:10",
+        "endTimestamp": "2026-12-06T08:10",
         "locationId": 13321,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T08:00"
+        "startTimestamp": "2026-12-06T08:00"
       }
     ],
     "lastPublishedDate": "2027-02-28T15:30:00"
@@ -890,10 +908,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T08:35",
+        "endTimestamp": "2026-12-07T08:25",
         "locationId": 13621,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T08:25"
+        "startTimestamp": "2026-12-07T08:15"
       }
     ],
     "lastPublishedDate": "2026-12-31T15:15:00"
@@ -903,10 +921,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-06T08:40",
+        "endTimestamp": "2026-12-08T08:40",
         "locationId": 14181,
         "remoteInd": false,
-        "startTimestamp": "2026-12-06T08:30"
+        "startTimestamp": "2026-12-08T08:30"
       }
     ],
     "lastPublishedDate": "2027-09-28T15:00:00"
@@ -933,10 +951,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T13:30",
+        "endTimestamp": "2026-12-09T08:20",
         "locationId": 14481,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T13:20"
+        "startTimestamp": "2026-12-09T08:10"
       }
     ],
     "lastPublishedDate": "2027-10-01T15:50:00"
@@ -946,10 +964,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-01-14T09:20",
+        "endTimestamp": "2027-01-14T09:30",
         "locationId": 14681,
         "remoteInd": false,
-        "startTimestamp": "2027-01-14T09:10"
+        "startTimestamp": "2027-01-14T09:20"
       }
     ],
     "lastPublishedDate": "2027-02-26T15:50:00"
@@ -976,10 +994,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-02-09T13:55",
+        "endTimestamp": "2027-02-11T09:55",
         "locationId": 16226,
         "remoteInd": false,
-        "startTimestamp": "2027-02-09T13:45"
+        "startTimestamp": "2027-02-11T09:45"
       }
     ],
     "lastPublishedDate": "2027-05-28T14:00:00"
@@ -989,10 +1007,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-02-18T11:10",
+        "endTimestamp": "2027-02-18T13:00",
         "locationId": 16242,
         "remoteInd": false,
-        "startTimestamp": "2027-02-18T11:00"
+        "startTimestamp": "2027-02-18T12:50"
       }
     ],
     "lastPublishedDate": "2027-02-25T14:50:00"
@@ -1041,10 +1059,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T12:50",
+        "endTimestamp": "2026-12-09T13:20",
         "locationId": 16277,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T12:40"
+        "startTimestamp": "2026-12-09T13:10"
       }
     ],
     "lastPublishedDate": "2027-06-30T15:30:00"
@@ -1054,10 +1072,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-08T12:40",
+        "endTimestamp": "2026-12-08T13:00",
         "locationId": 16278,
         "remoteInd": false,
-        "startTimestamp": "2026-12-08T12:30"
+        "startTimestamp": "2026-12-08T12:50"
       }
     ],
     "lastPublishedDate": "2026-12-08T14:50:00"
@@ -1080,25 +1098,16 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-01-19T08:20",
+        "endTimestamp": "2027-01-08T08:50",
         "locationId": 16460,
         "remoteInd": false,
-        "startTimestamp": "2027-01-19T08:10"
+        "startTimestamp": "2027-01-08T08:40"
       }
     ],
     "lastPublishedDate": "2027-10-01T15:40:00"
   },
   "16461": {
-    "availableSlots": [
-      {
-        "active": true,
-        "duration": 10,
-        "endTimestamp": "2026-12-08T18:10",
-        "locationId": 16461,
-        "remoteInd": false,
-        "startTimestamp": "2026-12-08T18:00"
-      }
-    ],
+    "availableSlots": [],
     "lastPublishedDate": "2027-01-28T14:20:00"
   },
   "16463": {
@@ -1106,10 +1115,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-02-02T11:20",
+        "endTimestamp": "2027-02-02T11:50",
         "locationId": 16463,
         "remoteInd": false,
-        "startTimestamp": "2027-02-02T11:10"
+        "startTimestamp": "2027-02-02T11:40"
       }
     ],
     "lastPublishedDate": "2027-03-02T08:50:00"
@@ -1135,10 +1144,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2027-01-15T14:00",
+        "endTimestamp": "2027-01-15T15:00",
         "locationId": 16547,
         "remoteInd": false,
-        "startTimestamp": "2027-01-15T13:50"
+        "startTimestamp": "2027-01-15T14:50"
       }
     ],
     "lastPublishedDate": "2027-01-31T07:40:00"
@@ -1165,10 +1174,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T10:50",
+        "endTimestamp": "2026-12-07T08:40",
         "locationId": 16610,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T10:40"
+        "startTimestamp": "2026-12-07T08:30"
       }
     ],
     "lastPublishedDate": "2027-01-23T15:50:00"
@@ -1178,13 +1187,13 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-08T20:00",
+        "endTimestamp": "2026-12-09T18:00",
         "locationId": 16611,
         "remoteInd": false,
-        "startTimestamp": "2026-12-08T19:50"
+        "startTimestamp": "2026-12-09T17:50"
       }
     ],
-    "lastPublishedDate": "2026-12-30T10:50:00"
+    "lastPublishedDate": "2026-12-30T15:50:00"
   },
   "16657": {
     "availableSlots": [],
@@ -1212,10 +1221,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T13:00",
+        "endTimestamp": "2026-12-06T08:30",
         "locationId": 16674,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T12:50"
+        "startTimestamp": "2026-12-06T08:20"
       }
     ],
     "lastPublishedDate": "2026-12-11T17:30:00"
@@ -1225,10 +1234,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-17T12:50",
+        "endTimestamp": "2026-12-17T13:20",
         "locationId": 16683,
         "remoteInd": false,
-        "startTimestamp": "2026-12-17T12:40"
+        "startTimestamp": "2026-12-17T13:10"
       }
     ],
     "lastPublishedDate": "2026-12-17T09:50:00"
@@ -1287,10 +1296,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-05T08:10",
+        "endTimestamp": "2026-12-12T08:10",
         "locationId": 16759,
         "remoteInd": false,
-        "startTimestamp": "2026-12-05T08:00"
+        "startTimestamp": "2026-12-12T08:00"
       }
     ],
     "lastPublishedDate": "2027-02-06T10:50:00"
@@ -1310,17 +1319,17 @@
   },
   "16781": {
     "availableSlots": [],
-    "lastPublishedDate": "2026-12-05T15:00:00"
+    "lastPublishedDate": null
   },
   "16793": {
     "availableSlots": [
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-09T16:20",
+        "endTimestamp": "2026-12-09T16:50",
         "locationId": 16793,
         "remoteInd": false,
-        "startTimestamp": "2026-12-09T16:10"
+        "startTimestamp": "2026-12-09T16:40"
       }
     ],
     "lastPublishedDate": "2026-12-10T17:50:00"
@@ -1343,10 +1352,10 @@
       {
         "active": true,
         "duration": 10,
-        "endTimestamp": "2026-12-09T08:20",
+        "endTimestamp": "2026-12-09T08:30",
         "locationId": 16837,
         "remoteInd": false,
-        "startTimestamp": "2026-12-09T08:10"
+        "startTimestamp": "2026-12-09T08:20"
       }
     ],
     "lastPublishedDate": "2026-12-31T15:50:00"
